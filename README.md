@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF14,50:00F5FF,100:7C3AED&height=190&section=header&text=SAMARJEET%20RAY&fontSize=50&fontColor=FFFFFF&fontAlignY=38&animation=twinkling"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=39FF14&center=true&vCenter=true&width=800&height=45&lines=Software+Engineer;Java+%7C+Spring+Boot+%7C+React;Building+systems%2C+not+just+projects."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=39FF14&center=true&vCenter=true&width=800&height=45&lines=Software+Engineering+Graduate;Java+%7C+JavaScript+%7C+Full-Stack+(MERN);Building+efficient%2C+scalable+solutions."/>
 
 <br>
 
@@ -29,21 +29,21 @@
 ```bash
 $ whoami
 
-Samarjeet Ray
+Samarjeet Kumar Ray
 
-role     → Software Engineer
-focus    → Backend + Full-Stack
-stack    → Java / Spring Boot / React
-interest → Distributed Systems / DSA
+role     → Software Engineering Graduate
+focus    → Full-Stack Development (MERN)
+stack    → Java / JavaScript / React / Node.js
+interest → DSA / OOPs / DBMS / SDLC
 
-mindset  → Build → Learn → Improve
+mindset  → Analyze → Design → Build → Ship
 ```
 
 </td>
 
 <td align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,js,kafka,docker&perline=3"/>
+<img src="https://skillicons.dev/icons?i=java,js,react,nodejs,express,mongodb,mysql&perline=4"/>
 
 </td>
 </tr>
@@ -51,47 +51,55 @@ mindset  → Build → Learn → Improve
 
 ---
 
-## 🧬 `02 / STACK`
+## 🎓 `02 / EDUCATION`
+
+**B.Tech in Computer Science and Business Systems** — Aug. 2022 – Aug. 2026
+Netaji Subhash Engineering College, Kolkata, West Bengal — CGPA: `7.23/10`
+
+---
+
+## 🧬 `03 / STACK`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,redux,js,vite,mysql,postgres,redis,kafka,docker,git,github&perline=7"/>
+<img src="https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mysql,mongodb,git,github&perline=6"/>
 
 <br>
 
-`Java` · `Spring Boot` · `React` · `JavaScript` · `SQL`
-`Microservices` · `Kafka` · `Redis` · `Docker` · `Git`
+`Java` · `JavaScript` · `HTML/CSS` · `React.js`
+`Node.js` · `Express.js` · `REST APIs` · `MySQL` · `MongoDB`
+`OOPs` · `DSA` · `DBMS` · `SDLC`
 
 </div>
 
 ---
 
-## 🚀 `03 / SELECTED BUILDS`
+## 🚀 `04 / SELECTED BUILDS`
 
 <table>
 <tr>
 
 <td width="50%" valign="top">
 
-### 💳 PayFlow
+### 🎫 AI Support Ticket System
 
-**Distributed Payment Platform**
+**Full-Stack Support Ticket Platform**
 
-`Java` `Spring Boot` `Kafka` `React` `Docker`
+`React` `Node.js` `Express` `MongoDB` `JWT`
 
 ```text
-CLIENT
-  ↓
-API GATEWAY
-  ↓
-USER ─ WALLET ─ TRANSACTION
-              ↓
-            KAFKA
-           ↙     ↘
-       REWARDS   NOTIFY
+USER ──▶ RAISE TICKET
+           ↓
+     JWT AUTH + RBAC
+           ↓
+     GEMINI AI (Inngest)
+     summarize · classify
+     recommend resolver
+           ↓
+   AUTO MODERATOR ASSIGN
 ```
 
-JWT · REST APIs · Microservices
+Role-based access · Event-driven workflows
 
 </td>
 
@@ -99,66 +107,22 @@ JWT · REST APIs · Microservices
 
 ### 💸 SplitKaro
 
-**Smart Expense Settlement**
+**Smart Expense Settlement PWA**
 
-`React 19` `Vite` `PWA`
+`React 19` `React Router v7` `Vite` `PWA`
 
 ```text
 EXPENSES
    ↓
 BALANCES
    ↓
-OPTIMIZE
+DEBT-SIMPLIFICATION ALGO
    ↓
 MINIMUM PAYMENTS
 ```
 
-⚡ Lighthouse `100` Desktop
-📱 Lighthouse `96` Mobile
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 📰 QuickNews
-
-**Global News Aggregator**
-
-`React` `Vite` `REST API` `PWA`
-
-🌍 Multi-country news
-🔐 Server-side API protection
-🌗 Dark / Light mode
-📱 Offline support
-
-**Lighthouse:** `96 Performance` · `100 Best Practices`
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🧠 Problem Solving
-
-```text
-PROBLEM
-   ↓
-BREAK DOWN
-   ↓
-DESIGN
-   ↓
-CODE
-   ↓
-TEST
-   ↓
-SHIP 🚀
-```
-
-`DSA` · `OOP` · `DBMS`
-`OS` · `System Design`
+⚡ Lighthouse `100` Desktop · `96` Mobile
+📱 Installable, offline-capable, no login required
 
 </td>
 
@@ -167,7 +131,14 @@ SHIP 🚀
 
 ---
 
-## 📊 `04 / GITHUB PULSE`
+## 🎨 `05 / BEYOND CODE`
+
+**Graphic Design Lead — College Tech Club**
+Led visual identity and event branding for college-level technical events.
+
+---
+
+## 📊 `06 / GITHUB PULSE`
 
 <div align="center">
 
@@ -183,25 +154,13 @@ SHIP 🚀
 
 ---
 
-## 🎯 `05 / CURRENTLY`
-
 <div align="center">
 
-`SPRING BOOT` → `MICROSERVICES` → `KAFKA` → `SYSTEM DESIGN` → `DSA`
-
-**Building better systems, one commit at a time.** 🚀
-
-</div>
-
----
-
-<div align="center">
-
-### `CODE • DESIGN • SCALE`
+### `LEARN • BUILD • SHIP`
 
 <a href="mailto:samarjeetkumarray01@gmail.com">📧 Email</a>
-  ·   <a href="https://linkedin.com/in/samarjeetray">💼 LinkedIn</a>
-  ·   <a href="https://github.com/SamarjeetRay">⚡ GitHub</a>
+  ·   <a href="https://linkedin.com/in/samarjeetray">💼 LinkedIn</a>
+  ·   <a href="https://github.com/SamarjeetRay">⚡ GitHub</a>
 
 <br><br>
 
