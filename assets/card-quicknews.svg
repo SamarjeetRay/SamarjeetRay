@@ -12,7 +12,7 @@
 
   <text x="26" y="34" class="mono" font-size="11" letter-spacing="1.4" fill="#EA580C">04 / PWA</text>
 
-  <text x="26" y="72" class="serif" font-size="25" font-weight="700" fill="#1C1917">QuickNews</text>
+  <text x="26" y="72" class="sans" font-size="24" font-weight="800" letter-spacing="-0.7" fill="#1C1917">QuickNews</text>
   <text x="26" y="98" class="sans" font-size="13" fill="#57534E">Real-time news reader with category and</text>
   <text x="26" y="116" class="sans" font-size="13" fill="#57534E">country filters plus dark/light modes.</text>
 

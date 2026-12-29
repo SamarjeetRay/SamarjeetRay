@@ -12,7 +12,7 @@
 
   <text x="26" y="34" class="mono" font-size="11" letter-spacing="1.4" fill="#78716C">02 / FULL-STACK</text>
 
-  <text x="26" y="72" class="serif" font-size="25" font-weight="700" fill="#1C1917">RankRush</text>
+  <text x="26" y="72" class="sans" font-size="24" font-weight="800" letter-spacing="-0.7" fill="#1C1917">RankRush</text>
   <text x="26" y="98" class="sans" font-size="13" fill="#57534E">Gamified student registry with course</text>
   <text x="26" y="116" class="sans" font-size="13" fill="#57534E">leaderboards and head-to-head scoring.</text>
 
