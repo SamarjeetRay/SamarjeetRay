@@ -1,12 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 56" width="860" height="56" role="img" aria-label="Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 54" width="860" height="54" role="img" aria-label="Footer">
   <defs>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes sweep { 0% { transform: translateX(-180px); } 100% { transform: translateX(860px); } }
+      .d1 { animation: pulse 1.8s ease-in-out infinite; }
+      .d2 { animation: pulse 1.8s 0.4s ease-in-out infinite; }
+      .d3 { animation: pulse 1.8s 0.8s ease-in-out infinite; }
+      .sw { animation: sweep 6s linear infinite; }
     </style>
   </defs>
-  <rect width="860" height="56" fill="#FAF8F5"/>
-  <rect x="0.5" y="0.5" width="859" height="55" fill="none" stroke="#E2DCD2" stroke-width="1"/>
-  <rect x="0" y="51" width="860" height="5" fill="#EA580C"/>
-  <text x="32" y="31" class="mono" font-size="11" letter-spacing="1.6" fill="#78716C">BUILD · MEASURE · REFINE</text>
-  <text x="828" y="31" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#1C1917">SAMARJEET RAY © 2026</text>
+  <rect width="860" height="54" fill="#FAF8F5"/>
+  <line x1="0.5" y1="0" x2="0.5" y2="54" stroke="#DFD8CC"/>
+  <line x1="859.5" y1="0" x2="859.5" y2="54" stroke="#DFD8CC"/>
+  <circle cx="32" cy="25" r="3" fill="#EA580C" class="d1"/>
+  <circle cx="44" cy="25" r="3" fill="#EA580C" class="d2"/>
+  <circle cx="56" cy="25" r="3" fill="#EA580C" class="d3"/>
+  <text x="72" y="29" class="mono" font-size="11" letter-spacing="1.6" fill="#78716C">BUILD · MEASURE · REFINE</text>
+  <text x="828" y="29" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#1C1917">SAMARJEET RAY</text>
+  <rect x="0" y="49" width="860" height="5" fill="#1C1917"/>
+  <rect x="0" y="49" width="180" height="5" fill="#EA580C" class="sw"/>
 </svg>
