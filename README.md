@@ -1,169 +1,121 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF14,50:00F5FF,100:7C3AED&height=190&section=header&text=SAMARJEET%20RAY&fontSize=50&fontColor=FFFFFF&fontAlignY=38&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FAF8F5,55:FDBA74,100:EA580C&height=175&section=header&text=Samarjeet%20Ray&fontSize=46&fontColor=1C1917&fontAlignY=38"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=39FF14&center=true&vCenter=true&width=800&height=45&lines=Software+Engineering+Graduate;Java+%7C+JavaScript+%7C+Full-Stack+(MERN);Building+efficient%2C+scalable+solutions."/>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=2600&pause=900&color=EA580C&center=true&vCenter=true&width=720&height=40&lines=CS+Graduate+%7C+Full-Stack+Developer;React+%7C+Node.js+%7C+FastAPI+%7C+MongoDB+%7C+PostgreSQL;Learning%2C+building%2C+and+shipping+real+projects."/>
 
 <br>
 
 <a href="https://linkedin.com/in/samarjeetray">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5FF"/>
+  <img src="https://img.shields.io/badge/LinkedIn-EA580C?style=for-the-badge&logo=linkedin&logoColor=FAF8F5"/>
 </a>
 <a href="https://github.com/SamarjeetRay">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=39FF14"/>
+  <img src="https://img.shields.io/badge/GitHub-1C1917?style=for-the-badge&logo=github&logoColor=FAF8F5"/>
 </a>
 <a href="https://leetcode.com/SamarjeetRay">
-<img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116"/>
+  <img src="https://img.shields.io/badge/LeetCode-F97316?style=for-the-badge&logo=leetcode&logoColor=FAF8F5"/>
+</a>
+<a href="mailto:samarjeetkumarray01@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA580C?style=for-the-badge&logo=gmail&logoColor=FAF8F5"/>
 </a>
 
 </div>
 
 ---
 
-## ⚡ `01 / PROFILE`
+## About Me
+
+Hi, I'm **Samarjeet Kumar Ray**, a B.Tech graduate in **Computer Science and Business Systems** from Netaji Subhash Engineering College, Kolkata (2022–2026).
+
+I enjoy building practical full-stack web apps—from REST APIs and background jobs to clean, responsive frontends—and regularly practice DSA in C++ and Java.
+
+---
+
+## Projects
 
 <table>
 <tr>
-<td width="55%">
+<td width="50%" valign="top">
 
-```bash
-$ whoami
+### 🎫 [AI Ticket Desk](https://github.com/SamarjeetRay/ai-ticket-desk)
 
-Samarjeet Kumar Ray
+Full-stack support ticket app where Google Gemini classifies tickets (priority, skills, helpful notes) in the background via Inngest and assigns them to a matching moderator.
 
-role     → Software Engineering Graduate
-focus    → Full-Stack Development (MERN)
-stack    → Java / JavaScript / React / Node.js
-interest → DSA / OOPs / DBMS / SDLC
+`React 19` `Express 5` `MongoDB Atlas` `Gemini AI` `Inngest`
 
-mindset  → Analyze → Design → Build → Ship
-```
+[Live App](https://ai-ticket-desk.vercel.app) · [Source Code](https://github.com/SamarjeetRay/ai-ticket-desk)
 
 </td>
+<td width="50%" valign="top">
 
-<td align="center">
+### 🏆 [RankRush](https://github.com/SamarjeetRay/RankRush)
 
-<img src="https://skillicons.dev/icons?i=java,js,react,nodejs,express,mongodb,mysql&perline=4"/>
+Gamified student registry for managing student records, exploring course leaderboards, and comparing scores head-to-head.
+
+`FastAPI` `PostgreSQL` `JavaScript` `REST API`
+
+[Source Code](https://github.com/SamarjeetRay/RankRush)
 
 </td>
 </tr>
-</table>
-
----
-
-## 🎓 `02 / EDUCATION`
-
-**B.Tech in Computer Science and Business Systems** — Aug. 2022 – Aug. 2026
-Netaji Subhash Engineering College, Kolkata, West Bengal — CGPA: `7.23/10`
-
----
-
-## 🧬 `03 / STACK`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mysql,mongodb,git,github&perline=6"/>
-
-<br>
-
-`Java` · `JavaScript` · `HTML/CSS` · `React.js`
-`Node.js` · `Express.js` · `REST APIs` · `MySQL` · `MongoDB`
-`OOPs` · `DSA` · `DBMS` · `SDLC`
-
-</div>
-
----
-
-## 🚀 `04 / SELECTED BUILDS`
-
-<table>
 <tr>
-
 <td width="50%" valign="top">
 
-### 🎫 AI Support Ticket System
+### 💸 [SplitKaro](https://github.com/SamarjeetRay/SplitKaro)
 
-**Full-Stack Support Ticket Platform**
-
-`React` `Node.js` `Express` `MongoDB` `JWT`
-
-```text
-USER ──▶ RAISE TICKET
-           ↓
-     JWT AUTH + RBAC
-           ↓
-     GEMINI AI (Inngest)
-     summarize · classify
-     recommend resolver
-           ↓
-   AUTO MODERATOR ASSIGN
-```
-
-Role-based access · Event-driven workflows
-
-</td>
-
-<td width="50%" valign="top">
-
-### 💸 SplitKaro
-
-**Smart Expense Settlement PWA**
+Installable expense-splitting PWA with a debt-simplification algorithm that minimizes group settlements. Works offline with no login required.
 
 `React 19` `React Router v7` `Vite` `PWA`
 
-```text
-EXPENSES
-   ↓
-BALANCES
-   ↓
-DEBT-SIMPLIFICATION ALGO
-   ↓
-MINIMUM PAYMENTS
-```
-
-⚡ Lighthouse `100` Desktop · `96` Mobile
-📱 Installable, offline-capable, no login required
+Lighthouse `100` Desktop · `96` Mobile · [Source Code](https://github.com/SamarjeetRay/SplitKaro)
 
 </td>
+<td width="50%" valign="top">
 
+### 📰 [QuickNews](https://github.com/SamarjeetRay/QuickNews)
+
+Real-time news reader PWA built with React + Vite featuring category and country filters, dark/light mode, and installable offline support.
+
+`React` `Vite` `JavaScript` `PWA`
+
+[Source Code](https://github.com/SamarjeetRay/QuickNews)
+
+</td>
 </tr>
 </table>
 
 ---
 
-## 🎨 `05 / BEYOND CODE`
-
-**Graphic Design Lead — College Tech Club**
-Led visual identity and event branding for college-level technical events.
-
----
-
-## 📊 `06 / GITHUB PULSE`
+## Tech Stack
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/SamarjeetRay?style=for-the-badge&label=FOLLOWERS&labelColor=0D1117&color=39FF14"/>
-
-<img src="https://img.shields.io/github/stars/SamarjeetRay?style=for-the-badge&label=STARS&labelColor=0D1117&color=00F5FF"/>
+<img src="https://skillicons.dev/icons?i=java,cpp,python,js,react,nodejs,express,fastapi,mongodb,postgres,mysql,tailwind,vite,git,github&perline=8&theme=light"/>
 
 <br><br>
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+`Java` · `C++` · `Python` · `JavaScript` · `React` · `Node.js` · `Express` · `FastAPI` · `MongoDB` · `PostgreSQL` · `MySQL` · `Tailwind CSS` · `Vite` · `Git`
 
 </div>
 
 ---
 
+## Education & Beyond Code
+
+- **B.Tech in Computer Science and Business Systems** (2022–2026) — Netaji Subhash Engineering College, Kolkata (`CGPA: 7.23/10`)
+- **Graphic Design Lead — College Tech Club** — Handled visual identity and event branding for college tech events
+
+---
+
+## GitHub Activity
+
 <div align="center">
 
-### `LEARN • BUILD • SHIP`
-
-<a href="mailto:samarjeetkumarray01@gmail.com">📧 Email</a>
-  ·   <a href="https://linkedin.com/in/samarjeetray">💼 LinkedIn</a>
-  ·   <a href="https://github.com/SamarjeetRay">⚡ GitHub</a>
-
-<br><br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:00F5FF,100:39FF14&height=100&section=footer"/>
+<img src="https://img.shields.io/github/followers/SamarjeetRay?style=for-the-badge&label=FOLLOWERS&labelColor=FAF8F5&color=EA580C"/>
+<img src="https://img.shields.io/github/stars/SamarjeetRay?style=for-the-badge&label=STARS&labelColor=FAF8F5&color=F97316"/>
 
 </div>
+
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EA580C,55:FDBA74,100:FAF8F5&height=95&section=footer"/>
