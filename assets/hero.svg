@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 246" width="860" height="246" role="img" aria-label="Samarjeet Ray - Full-Stack Developer and UI/UX Designer">
   <defs>
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#E3DDD2"/>
+      <circle cx="2" cy="2" r="1" fill="#E5E0D8"/>
     </pattern>
     <style>
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      .sans { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .display { font-family: "Syne", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .body { font-family: "Outfit", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
       @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
       @keyframes sweep { 0% { transform: translateX(-220px); } 100% { transform: translateX(860px); } }
@@ -15,40 +16,39 @@
     </style>
   </defs>
 
-  <rect width="860" height="246" fill="#FAF8F5"/>
+  <rect width="860" height="246" fill="#F6F3EE"/>
   <rect width="860" height="246" fill="url(#dots)"/>
-  <line x1="0.5" y1="0" x2="0.5" y2="246" stroke="#DFD8CC"/>
-  <line x1="859.5" y1="0" x2="859.5" y2="246" stroke="#DFD8CC"/>
-  <line x1="0" y1="0.5" x2="860" y2="0.5" stroke="#DFD8CC"/>
-  <rect x="0" y="0" width="860" height="5" fill="#1C1917"/>
-  <rect x="0" y="0" width="220" height="5" fill="#EA580C" class="sweep"/>
+  <line x1="0.5" y1="0" x2="0.5" y2="246" stroke="#E5E0D8"/>
+  <line x1="859.5" y1="0" x2="859.5" y2="246" stroke="#E5E0D8"/>
+  <line x1="0" y1="0.5" x2="860" y2="0.5" stroke="#E5E0D8"/>
+  <rect x="0" y="0" width="860" height="5" fill="#1A1816"/>
+  <rect x="0" y="0" width="220" height="5" fill="#E8572A" class="sweep"/>
 
-  <text x="42" y="42" class="mono" font-size="11" letter-spacing="1.6" fill="#78716C">PORTFOLIO / 2026</text>
-  <text x="192" y="42" class="mono" font-size="11" fill="#D6CFC4">/</text>
-  <text x="212" y="42" class="mono" font-size="11" letter-spacing="1.6" fill="#78716C">DEV + UI/UX</text>
-  <circle cx="678" cy="38" r="4" fill="#EA580C" class="dot"/>
-  <text x="692" y="42" class="mono" font-size="11" letter-spacing="1.4" fill="#1C1917">OPEN TO ROLES</text>
-  <line x1="42" y1="60" x2="818" y2="60" stroke="#E2DCD2" stroke-width="1"/>
+  <text x="42" y="42" class="mono" font-size="11" letter-spacing="1.6" fill="#7A756E">PORTFOLIO / 2026</text>
+  <text x="192" y="42" class="mono" font-size="11" fill="#E5E0D8">/</text>
+  <text x="212" y="42" class="mono" font-size="11" letter-spacing="1.6" fill="#7A756E">DEV + UI/UX</text>
+  <circle cx="678" cy="38" r="4" fill="#1D7874" class="dot"/>
+  <text x="692" y="42" class="mono" font-size="11" letter-spacing="1.4" fill="#1A1816">OPEN TO ROLES</text>
+  <line x1="42" y1="60" x2="818" y2="60" stroke="#E5E0D8" stroke-width="1"/>
 
-  <rect x="42" y="84" width="22" height="2" fill="#EA580C"/>
-  <text x="74" y="89" class="mono" font-size="11" letter-spacing="1.8" fill="#EA580C">FULL-STACK DEVELOPER &amp; UI/UX DESIGNER</text>
+  <rect x="42" y="84" width="22" height="2" fill="#E8572A"/>
+  <text x="74" y="89" class="mono" font-size="11" letter-spacing="1.8" fill="#E8572A">FULL-STACK DEVELOPER &amp; UI/UX DESIGNER</text>
 
-  <text x="42" y="150" class="sans" font-size="60" font-weight="800" letter-spacing="-2.4" fill="#1C1917">Samar<tspan fill="#EA580C">jeet</tspan> Ray</text>
-  <text x="44" y="185" class="sans" font-size="16" font-weight="400" fill="#57534E">Designing clean interfaces and engineering fast APIs, PWAs, and AI workflows.</text>
+  <text x="42" y="150" class="display" font-size="58" font-weight="800" letter-spacing="-2.2" fill="#1A1816">Samar<tspan fill="#E8572A">jeet</tspan> Ray</text>
+  <text x="44" y="185" class="body" font-size="16" font-weight="400" fill="#7A756E">Designing clean interfaces and engineering fast APIs, PWAs, and AI workflows.</text>
 
-  <line x1="42" y1="206" x2="640" y2="206" stroke="#E7E2D9" stroke-width="1"/>
-  <text x="42" y="227" class="mono" font-size="10.5" letter-spacing="1.2" fill="#78716C">4 FEATURED BUILDS  ·  REACT  ·  NODE.JS  ·  FASTAPI  ·  UI/UX</text>
+  <line x1="42" y1="206" x2="640" y2="206" stroke="#E5E0D8" stroke-width="1"/>
+  <text x="42" y="227" class="mono" font-size="10.5" letter-spacing="1.2" fill="#7A756E">4 FEATURED BUILDS  ·  REACT  ·  NODE.JS  ·  FASTAPI  ·  UI/UX</text>
 
-  <!-- Right animated geometric emblem (no SR text) -->
   <g transform="translate(678, 82)">
-    <rect x="0" y="0" width="140" height="140" fill="#1C1917"/>
-    <rect x="10" y="10" width="120" height="120" fill="none" stroke="#EA580C" stroke-width="1" stroke-dasharray="4 4"/>
+    <rect x="0" y="0" width="140" height="140" fill="#1A1816"/>
+    <rect x="10" y="10" width="120" height="120" fill="none" stroke="#E8572A" stroke-width="1" stroke-dasharray="4 4"/>
     <g class="ring">
-      <circle cx="70" cy="70" r="44" fill="none" stroke="#FAF8F5" stroke-width="1" stroke-dasharray="10 8"/>
-      <circle cx="70" cy="26" r="4.5" fill="#EA580C"/>
+      <circle cx="70" cy="70" r="44" fill="none" stroke="#F6F3EE" stroke-width="1" stroke-dasharray="10 8"/>
+      <circle cx="70" cy="26" r="4.5" fill="#E8572A"/>
     </g>
-    <circle cx="70" cy="70" r="20" fill="#EA580C"/>
-    <circle cx="70" cy="70" r="7" fill="#FAF8F5"/>
+    <circle cx="70" cy="70" r="20" fill="#E8572A"/>
+    <circle cx="70" cy="70" r="7" fill="#F6F3EE"/>
   </g>
-  <line x1="0" y1="245.5" x2="860" y2="245.5" stroke="#DFD8CC"/>
+  <line x1="0" y1="245.5" x2="860" y2="245.5" stroke="#E5E0D8"/>
 </svg>

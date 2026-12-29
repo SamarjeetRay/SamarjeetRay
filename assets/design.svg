@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 112" width="860" height="112" role="img" aria-label="UI/UX Design Craft">
   <defs>
     <style>
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      .sans { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .display { font-family: "Syne", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .body { font-family: "Outfit", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
       .track { animation: marquee 18s linear infinite; }
     </style>
@@ -10,23 +11,22 @@
       <rect x="0" y="82" width="860" height="30"/>
     </clipPath>
   </defs>
-  <rect width="860" height="112" fill="#FAF8F5"/>
-  <line x1="0.5" y1="0" x2="0.5" y2="112" stroke="#DFD8CC"/>
-  <line x1="859.5" y1="0" x2="859.5" y2="112" stroke="#DFD8CC"/>
-  <rect x="0" y="0" width="6" height="82" fill="#EA580C"/>
+  <rect width="860" height="112" fill="#FFFFFF"/>
+  <line x1="0.5" y1="0" x2="0.5" y2="112" stroke="#E5E0D8"/>
+  <line x1="859.5" y1="0" x2="859.5" y2="112" stroke="#E5E0D8"/>
+  <rect x="0" y="0" width="6" height="82" fill="#E8572A"/>
 
-  <text x="32" y="30" class="mono" font-size="10.5" letter-spacing="1.6" fill="#EA580C">DESIGN CRAFT</text>
-  <text x="32" y="60" class="sans" font-size="24" font-weight="800" letter-spacing="-0.8" fill="#1C1917">UI/UX Designer &amp; Visual Thinker</text>
+  <text x="32" y="30" class="mono" font-size="10.5" letter-spacing="1.6" fill="#E8572A">DESIGN CRAFT</text>
+  <text x="32" y="60" class="display" font-size="24" font-weight="800" letter-spacing="-0.8" fill="#1A1816">UI/UX Designer &amp; Visual Thinker</text>
 
-  <line x1="488" y1="18" x2="488" y2="66" stroke="#E2DCD2" stroke-width="1"/>
-  <text x="514" y="38" class="sans" font-size="13.5" fill="#57534E">Former Graphic Design Lead for college tech events.</text>
-  <text x="514" y="59" class="sans" font-size="13.5" fill="#57534E">Focused on clear hierarchy, calm palettes, and usable layouts.</text>
+  <line x1="488" y1="18" x2="488" y2="66" stroke="#E5E0D8" stroke-width="1"/>
+  <text x="514" y="38" class="body" font-size="13.5" fill="#7A756E">Former Graphic Design Lead for college tech events.</text>
+  <text x="514" y="59" class="body" font-size="13.5" fill="#7A756E">Focused on clear hierarchy, calm palettes, and usable layouts.</text>
 
-  <!-- Animated editorial ticker strip -->
-  <rect x="0" y="82" width="860" height="30" fill="#1C1917"/>
+  <rect x="0" y="82" width="860" height="30" fill="#1A1816"/>
   <g clip-path="url(#band)">
     <g class="track">
-      <text x="0" y="101" class="mono" font-size="10.5" letter-spacing="2" fill="#FDBA74">UI/UX DESIGN  ·  FULL-STACK APIS  ·  AI WORKFLOWS  ·  TYPOGRAPHY  ·  OFFLINE PWAS  ·  CLEAN SYSTEMS  ·  UI/UX DESIGN  ·  FULL-STACK APIS  ·  AI WORKFLOWS  ·  TYPOGRAPHY  ·  OFFLINE PWAS  ·  CLEAN SYSTEMS  ·  </text>
+      <text x="0" y="101" class="mono" font-size="10.5" letter-spacing="2" fill="#F6F3EE">UI/UX DESIGN  <tspan fill="#E8572A">·</tspan>  FULL-STACK APIS  <tspan fill="#1D7874">·</tspan>  AI WORKFLOWS  <tspan fill="#E8572A">·</tspan>  TYPOGRAPHY  <tspan fill="#1D7874">·</tspan>  OFFLINE PWAS  <tspan fill="#E8572A">·</tspan>  CLEAN SYSTEMS  <tspan fill="#1D7874">·</tspan>  UI/UX DESIGN  <tspan fill="#E8572A">·</tspan>  FULL-STACK APIS  <tspan fill="#1D7874">·</tspan>  AI WORKFLOWS  <tspan fill="#E8572A">·</tspan>  TYPOGRAPHY  <tspan fill="#1D7874">·</tspan>  OFFLINE PWAS  <tspan fill="#E8572A">·</tspan>  CLEAN SYSTEMS  <tspan fill="#1D7874">·</tspan>  </text>
     </g>
   </g>
 </svg>
